@@ -1,16 +1,49 @@
-## Hi there 👋
 
-<!--
-**uzair0x7/uzair0x7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi, I'm Uzair Ali 👋
 
-Here are some ideas to get you started:
+I'm a Computer Science student and full-stack developer passionate about building modern web applications and exploring system design. I enjoy creating clean, scalable solutions while continuously learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Currently Working On
+
+- Building full-stack web applications
+- Learning system design and software architecture
+- Improving my backend architecture and scalability skills
+- Contributing to personal projects and open-source when possible
+
+## 🛠️ Tools & Technologies
+
+**Languages**
+- JavaScript
+- Python
+- PHP
+- C++
+- Java
+- SQL
+
+**Frontend**
+- React
+- HTML5
+- CSS3
+- Bootstrap
+
+**Backend**
+- Node.js
+- Express.js
+- REST APIs
+
+**Database**
+- MongoDB
+- MySQL
+
+**Tools**
+- Git
+- GitHub
+- VS Code
+- Postman
+- Docker
+- Linux
+
+## 📫 Reach Me
+
+- **Email:** uzaairaamir@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/uzairdev1/
