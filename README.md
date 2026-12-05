@@ -1,7 +1,10 @@
-# Uzair Ali
+# <p align="center">Uzair Ali</p>
 
-### Full Stack Developer | Software Engineer | Computer Science Student
+<h3 align="center">Full Stack Developer | Software Engineer | Computer Science Student</h3>
 
+<p align="center">
+  <strong>I turn ideas into software, and software into products.</strong>
+</p>
 **I turn ideas into software, and software into products.**
 
 I'm a Computer Science student and Full Stack Developer interested in building products that solve real problems. I work across frontend and backend engineering, developing applications that combine thoughtful user experiences with reliable backend architecture.
